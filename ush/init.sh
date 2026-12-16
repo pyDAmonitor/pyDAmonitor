@@ -21,7 +21,7 @@ case ${MACHINE} in
     FIX_RRFS_LOCATION=/lfs5/BMC/nrtrr/FIX_pyDAmonitor
     ;;
   orion|hercules)
-    FIX_RRFS_LOCATION=/work/noaa/zrtrr/FIX_pyDAmonitor
+    FIX_RRFS_LOCATION=/work3/noaa/zrtrr/FIX_pyDAmonitor
     ;;
   gaeac?)
     if [[ -d /gpfs/f5 ]]; then
